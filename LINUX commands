@@ -1,0 +1,3 @@
+chmod u+w  //Chmod to give or remove permissions
+u is the user and w is for write
+chmod a-w  // a is for all. For any file giving this command will remove the write permissions. No one can delete this file or folder.
